@@ -5,6 +5,8 @@
 // @match        https://www.instagram.com/*
 // @run-at       document-start
 // @inject-into  content
+// @updateURL    https://raw.githubusercontent.com/flying-developer/instagram-focus/main/instagram-focus.user.js
+// @downloadURL  https://raw.githubusercontent.com/flying-developer/instagram-focus/main/instagram-focus.user.js
 // ==/UserScript==
 
 (() => {
